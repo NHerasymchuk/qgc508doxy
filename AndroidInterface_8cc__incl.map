@@ -1,0 +1,34 @@
+<map id="src/Android/AndroidInterface.cc" name="src/Android/AndroidInterface.cc">
+<area shape="rect" id="Node000001" title=" " alt="" coords="469,5,695,31"/>
+<area shape="rect" id="Node000002" href="$AndroidInterface_8h.html" title=" " alt="" coords="123,79,265,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="520,33,270,79,270,74,519,28"/>
+<area shape="rect" id="Node000006" href="$QGCLoggingCategory_8h.html" title=" " alt="" coords="407,79,578,104"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="569,33,520,72,516,68,566,29"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="602,79,741,104"/>
+<area shape="poly" id="edge16_Node000001_Node000014" title=" " alt="" coords="598,29,648,68,644,72,595,33"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="765,79,945,104"/>
+<area shape="poly" id="edge17_Node000001_Node000015" title=" " alt="" coords="627,28,799,73,797,78,625,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,152,124,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="174,106,99,147,97,143,172,102"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="185,299,376,324"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="193,105,187,138,186,158,190,177,204,209,222,239,261,287,257,290,218,242,199,211,185,178,181,158,181,138,188,104"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="199,152,250,177"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="202,103,217,139,212,141,197,105"/>
+<area shape="poly" id="edge12_Node000006_Node000004" title=" " alt="" coords="408,105,357,122,334,136,315,154,296,185,285,220,281,255,281,285,276,285,276,255,280,219,291,182,311,150,331,132,355,118,406,100"/>
+<area shape="rect" id="Node000007" href="$QmlObjectListModel_8h.html" title=" " alt="" coords="325,152,492,177"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="481,106,435,145,431,141,477,102"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="517,152,639,177"/>
+<area shape="poly" id="edge13_Node000006_Node000011" title=" " alt="" coords="508,102,555,141,552,145,505,106"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="664,152,807,177"/>
+<area shape="poly" id="edge14_Node000006_Node000012" title=" " alt="" coords="532,101,684,146,682,151,531,107"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="831,152,941,177"/>
+<area shape="poly" id="edge15_Node000006_Node000013" title=" " alt="" coords="556,101,818,148,817,154,555,107"/>
+<area shape="poly" id="edge11_Node000007_Node000004" title=" " alt="" coords="400,180,302,290,298,287,396,176"/>
+<area shape="rect" id="Node000008" href="$ObjectListModelBase_8h.html" title=" " alt="" coords="409,225,579,251"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="424,175,471,214,468,219,421,179"/>
+<area shape="poly" id="edge9_Node000008_Node000004" title=" " alt="" coords="461,253,329,297,327,292,459,248"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="400,299,599,324"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="498,251,500,285,495,285,492,251"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="623,299,875,324"/>
+<area shape="poly" id="edge10_Node000008_Node000010" title=" " alt="" coords="536,248,695,292,694,298,534,253"/>
+</map>

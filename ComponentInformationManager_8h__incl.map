@@ -1,0 +1,22 @@
+<map id="src/Vehicle/ComponentInformation/ComponentInformationManager.h" name="src/Vehicle/ComponentInformation/ComponentInformationManager.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="437,5,684,45"/>
+<area shape="rect" id="Node000002" href="$MAVLinkLib_8h.html" title=" " alt="" coords="238,93,347,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="497,48,345,92,344,87,496,43"/>
+<area shape="rect" id="Node000007" href="$StateMachine_8h.html" title=" " alt="" coords="549,93,671,119"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="575,44,598,80,593,83,570,47"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="465,167,656,192"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="553,46,541,80,538,99,539,118,551,154,546,155,534,119,533,99,536,79,548,45"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="695,93,866,119"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="614,43,736,86,734,91,612,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,167,76,192"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="253,121,90,167,89,162,251,116"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="101,167,231,192"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="274,121,200,162,197,157,271,116"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="255,167,330,192"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="295,119,295,153,290,153,290,119"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="355,167,441,192"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="311,116,371,157,368,161,308,121"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="604,121,579,157,574,154,600,117"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="681,167,803,192"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="632,116,710,158,707,162,630,121"/>
+</map>

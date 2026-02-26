@@ -1,0 +1,13 @@
+<map id="src/Viewer3D/OsmParser.h" name="src/Viewer3D/OsmParser.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="527,5,720,31"/>
+<area shape="rect" id="Node000002" href="$CityMapGeometry_8cc.html" title=" " alt="" coords="5,86,252,111"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="538,35,201,89,200,83,537,30"/>
+<area shape="rect" id="Node000003" href="$OsmParser_8cc.html" title=" " alt="" coords="276,86,475,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="575,37,412,89,411,83,574,32"/>
+<area shape="rect" id="Node000004" href="$Viewer3DManager_8cc.html" title=" " alt="" coords="499,86,748,111"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="626,44,626,86,621,86,621,44"/>
+<area shape="rect" id="Node000005" href="$Viewer3DQmlBackend_8cc.html" title=" " alt="" coords="773,79,975,119"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="674,32,815,76,813,81,672,37"/>
+<area shape="rect" id="Node000006" href="$Viewer3DTerrainTexture_8cc.html" title=" " alt="" coords="999,79,1218,119"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="708,30,999,77,999,82,707,35"/>
+</map>

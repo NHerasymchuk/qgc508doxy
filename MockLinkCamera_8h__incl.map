@@ -1,0 +1,15 @@
+<map id="src/Comms/MockLink/MockLinkCamera.h" name="src/Comms/MockLink/MockLinkCamera.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="235,5,396,45"/>
+<area shape="rect" id="Node000002" href="$MAVLinkLib_8h.html" title=" " alt="" coords="174,93,283,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="296,48,254,86,250,82,293,44"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="308,93,499,119"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="338,44,382,82,378,86,335,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,167,76,192"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="199,121,85,164,83,159,198,116"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="101,167,231,192"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="220,121,187,158,183,154,216,117"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="255,167,330,192"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="241,117,275,155,271,158,237,121"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="355,167,441,192"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="257,116,359,159,357,164,255,121"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="src/Viewer3D/CityMapGeometry.h" name="src/Viewer3D/CityMapGeometry.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="141,5,383,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,124,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="231,33,111,76,109,71,229,28"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="149,79,375,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="265,31,265,65,259,65,259,31"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="400,79,652,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="305,28,471,72,469,78,304,33"/>
+</map>

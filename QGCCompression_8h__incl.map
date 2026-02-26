@@ -1,0 +1,20 @@
+<map id="src/Utilities/Compression/QGCCompression.h" name="src/Utilities/Compression/QGCCompression.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="449,5,635,45"/>
+<area shape="rect" id="Node000002" href="$QGCCompressionTypes_8h.html" title="Shared type definitions for compression/archive operations." alt="" coords="124,93,309,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="465,48,278,93,277,88,463,43"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="287,167,405,192"/>
+<area shape="poly" id="edge7_Node000001_Node000004" title=" " alt="" coords="454,48,411,67,375,95,358,123,351,154,345,153,353,121,371,92,408,62,452,43"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="385,93,531,119"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="523,48,482,86,479,82,520,44"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="556,93,696,119"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="564,44,605,82,602,86,561,48"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="720,93,863,119"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="603,43,743,87,741,92,601,48"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="887,93,987,119"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="636,42,874,90,873,95,635,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,167,151,192"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="196,121,114,163,112,158,193,116"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="239,116,314,157,311,162,236,121"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="175,167,261,192"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="220,119,220,153,215,153,214,119"/>
+</map>

@@ -1,0 +1,27 @@
+<map id="src/Viewer3D/OsmParserThread.cc" name="src/Viewer3D/OsmParserThread.cc">
+<area shape="rect" id="Node000001" title=" " alt="" coords="837,5,1082,31"/>
+<area shape="rect" id="Node000002" href="$OsmParserThread_8h.html" title=" " alt="" coords="557,79,706,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="907,33,698,78,697,73,906,28"/>
+<area shape="rect" id="Node000010" href="$QGCGeo_8h.html" title="Geographic coordinate conversion utilities using GeographicLib." alt="" coords="915,79,1004,104"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="962,31,962,65,957,65,957,31"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="1029,79,1133,104"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="980,28,1051,69,1048,74,977,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="162,152,285,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="566,107,299,153,298,148,565,101"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="309,152,436,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="590,107,428,151,427,146,589,101"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="460,152,635,177"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="620,106,573,145,570,141,616,102"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="659,152,769,177"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="646,102,692,141,688,145,643,106"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="793,152,925,177"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="669,101,810,145,808,150,667,107"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="5,152,137,177"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="557,104,151,155,150,149,556,99"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="949,152,1169,177"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="701,101,977,147,976,152,700,107"/>
+<area shape="poly" id="edge11_Node000010_Node000007" title=" " alt="" coords="945,106,888,146,885,142,942,102"/>
+<area shape="poly" id="edge12_Node000010_Node000009" title=" " alt="" coords="977,102,1033,142,1030,146,974,106"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="1193,152,1384,177"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="1005,100,1223,147,1222,152,1004,105"/>
+</map>

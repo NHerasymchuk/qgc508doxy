@@ -1,0 +1,18 @@
+<map id="src/Viewer3D/Viewer3DQml/Drones/Djif450" name="src/Viewer3D/Viewer3DQml/Drones/Djif450">
+<area shape="rect" id="node2" href="dir_8f92aec658d31f70719b56f974a0b177.html" title="DroneModel_arm_1" alt="" coords="2601,63,2751,88"/>
+<area shape="rect" id="node3" href="dir_fa3763f33eb8bcb056dbb6ae9f273476.html" title="DroneModel_arm_2" alt="" coords="2428,63,2577,88"/>
+<area shape="rect" id="node4" href="dir_1d46afd83a29dd102441d00bf0b0eedd.html" title="DroneModel_arm_3" alt="" coords="2255,63,2404,88"/>
+<area shape="rect" id="node5" href="dir_a1da603f81a6bc851ac9d4ae20bc54fe.html" title="DroneModel_arm_4" alt="" coords="2081,63,2231,88"/>
+<area shape="rect" id="node6" href="dir_b6f167d2dc55de153fd6767256256a7f.html" title="DroneModel_Base_bottom_1" alt="" coords="1847,63,2057,88"/>
+<area shape="rect" id="node7" href="dir_e251980d9042f0d7ba0ef05366a4e0f2.html" title="DroneModel_Base_Top_1" alt="" coords="1639,63,1823,88"/>
+<area shape="rect" id="node8" href="dir_695ba5830735894d52944eb42660359d.html" title="DroneModel_BLDC_1" alt="" coords="1455,63,1614,88"/>
+<area shape="rect" id="node9" href="dir_10fe480e28f01edc84b9d1578f0ecbc8.html" title="DroneModel_BLDC_2" alt="" coords="1273,63,1431,88"/>
+<area shape="rect" id="node10" href="dir_229b2160b73bf16192470615a3885ee4.html" title="DroneModel_BLDC_3" alt="" coords="1090,63,1249,88"/>
+<area shape="rect" id="node11" href="dir_2cbe1c3ee07f5ee5e1dc7f533b652577.html" title="DroneModel_BLDC_4" alt="" coords="907,63,1066,88"/>
+<area shape="rect" id="node12" href="dir_772d6357ca4cbe7455d8b4616ba4c9f4.html" title="DroneModel_propeller22_1" alt="" coords="685,63,883,88"/>
+<area shape="rect" id="node13" href="dir_2373cedcabce4cd5ad101b358f9b653d.html" title="DroneModel_propeller22_2" alt="" coords="464,63,661,88"/>
+<area shape="rect" id="node14" href="dir_1941356589f1596cb73d57ae16d7f407.html" title="DroneModel_propeller2_2" alt="" coords="251,63,440,88"/>
+<area shape="rect" id="node15" href="dir_e631324196a5baa2e39b2138d4b97a6b.html" title="DroneModel_propeller2_7" alt="" coords="37,63,227,88"/>
+<area shape="rect" id="clust2" href="dir_29a3de18aef9816725cd57ac6320eaaf.html" alt="" coords="27,52,2855,99"/>
+<area shape="rect" id="clust1" href="dir_4346ef3e6b3dde1b3a8066901a9bd461.html" title="Drones" alt="" coords="16,16,2865,109"/>
+</map>

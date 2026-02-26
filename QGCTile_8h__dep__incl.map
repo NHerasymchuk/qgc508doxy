@@ -1,0 +1,37 @@
+<map id="src/QtLocationPlugin/QGCTile.h" name="src/QtLocationPlugin/QGCTile.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="946,5,1101,45"/>
+<area shape="rect" id="Node000002" href="$QGCMapEngine_8cpp.html" title=" " alt="" coords="266,181,421,221"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="933,49,728,96,408,184,406,179,727,91,932,43"/>
+<area shape="rect" id="Node000003" href="$QGCMapTasks_8h.html" title=" " alt="" coords="739,93,894,133"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="966,53,863,96,861,91,964,48"/>
+<area shape="rect" id="Node000015" href="$QGCTileCacheDatabase_8cpp.html" title=" " alt="" coords="1351,181,1559,221"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="1115,30,1168,38,1226,49,1286,67,1342,91,1373,111,1401,134,1443,179,1439,183,1397,138,1370,115,1339,96,1284,72,1225,55,1167,43,1114,35"/>
+<area shape="rect" id="Node000016" href="$QGCTileCacheDatabase_8h.html" title=" " alt="" coords="1135,93,1328,133"/>
+<area shape="poly" id="edge17_Node000001_Node000016" title=" " alt="" coords="1083,48,1187,91,1185,96,1081,53"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="726,133,440,184,421,187,420,182,439,179,725,128"/>
+<area shape="rect" id="Node000004" href="$QGCCachedTileSet_8cpp.html" title=" " alt="" coords="5,277,180,317"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="726,131,590,155,528,169,484,184,470,193,460,203,450,214,434,224,369,247,316,256,261,261,193,272,163,279,162,274,192,267,261,255,315,251,368,242,431,219,446,210,456,199,466,189,482,179,527,164,589,150,725,125"/>
+<area shape="rect" id="Node000005" href="$QGCMapEngineManager_8h.html" title=" " alt="" coords="495,181,690,221"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="756,141,643,184,641,179,754,136"/>
+<area shape="rect" id="Node000009" href="$QGCTileCacheWorker_8cpp.html" title=" " alt="" coords="1136,181,1327,221"/>
+<area shape="poly" id="edge10_Node000003_Node000009" title=" " alt="" coords="908,131,1141,179,1140,184,907,136"/>
+<area shape="rect" id="Node000010" href="$QGeoFileTileCacheQGC_8cpp.html" title=" " alt="" coords="714,181,919,221"/>
+<area shape="poly" id="edge11_Node000003_Node000010" title=" " alt="" coords="819,147,819,181,814,181,814,147"/>
+<area shape="rect" id="Node000011" href="$QGeoMapReplyQGC_8h.html" title=" " alt="" coords="943,181,1111,221"/>
+<area shape="poly" id="edge12_Node000003_Node000011" title=" " alt="" coords="876,136,982,179,980,184,874,141"/>
+<area shape="poly" id="edge7_Node000005_Node000004" title=" " alt="" coords="482,223,193,272,162,279,161,274,192,267,481,218"/>
+<area shape="rect" id="Node000006" href="$QGroundControlQmlGlobal_8cc.html" title=" " alt="" coords="205,277,439,317"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="526,228,378,279,376,274,524,223"/>
+<area shape="rect" id="Node000007" href="$QGCMapEngineManager_8cc.html" title=" " alt="" coords="464,277,665,317"/>
+<area shape="poly" id="edge8_Node000005_Node000007" title=" " alt="" coords="586,235,573,277,568,276,580,234"/>
+<area shape="rect" id="Node000008" href="$QGeoTiledMappingManagerEngineQGC_8cpp.html" title=" " alt="" coords="690,269,941,324"/>
+<area shape="poly" id="edge9_Node000005_Node000008" title=" " alt="" coords="651,224,754,267,752,272,649,229"/>
+<area shape="rect" id="Node000012" href="$QGeoMapReplyQGC_8cpp.html" title=" " alt="" coords="965,277,1148,317"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="1040,234,1053,276,1048,277,1035,235"/>
+<area shape="rect" id="Node000013" href="$QGeoTileFetcherQGC_8cpp.html" title=" " alt="" coords="1172,277,1363,317"/>
+<area shape="poly" id="edge14_Node000011_Node000013" title=" " alt="" coords="1090,224,1220,274,1218,279,1088,229"/>
+<area shape="rect" id="Node000014" href="$TerrainTileManager_8cc.html" title=" " alt="" coords="1387,284,1622,309"/>
+<area shape="poly" id="edge15_Node000011_Node000014" title=" " alt="" coords="1125,219,1376,267,1449,281,1448,287,1375,272,1124,224"/>
+<area shape="poly" id="edge19_Node000016_Node000009" title=" " alt="" coords="1234,147,1234,181,1229,181,1229,147"/>
+<area shape="poly" id="edge18_Node000016_Node000015" title=" " alt="" coords="1294,136,1407,179,1405,184,1292,141"/>
+</map>

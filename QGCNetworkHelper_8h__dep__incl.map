@@ -1,0 +1,48 @@
+<map id="src/Utilities/Network/QGCNetworkHelper.h" name="src/Utilities/Network/QGCNetworkHelper.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1573,5,1737,45"/>
+<area shape="rect" id="Node000002" href="$VehicleCameraControl_8cc.html" title=" " alt="" coords="5,101,204,141"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1560,31,881,53,496,71,337,83,216,96,176,103,175,98,215,91,336,78,496,66,881,47,1559,26"/>
+<area shape="rect" id="Node000003" href="$BluetoothLink_8cc.html" title=" " alt="" coords="228,108,435,133"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1560,29,1357,32,1081,42,766,62,605,77,448,96,375,111,373,105,447,91,604,71,766,56,1081,36,1357,27,1560,24"/>
+<area shape="rect" id="Node000004" href="$LinkManager_8cc.html" title=" " alt="" coords="459,108,659,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1560,31,1392,36,1171,47,922,66,672,96,602,111,600,105,671,91,922,61,1171,41,1392,30,1560,25"/>
+<area shape="rect" id="Node000005" href="$TCPLink_8cc.html" title=" " alt="" coords="683,108,851,133"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1560,32,1423,38,1249,49,1056,68,864,96,804,110,803,105,863,91,1056,63,1248,44,1423,33,1559,26"/>
+<area shape="rect" id="Node000006" href="$UDPLink_8cc.html" title=" " alt="" coords="876,108,1048,133"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="1560,36,1335,58,1201,75,1068,96,1003,111,1002,105,1067,91,1200,70,1334,53,1559,31"/>
+<area shape="rect" id="Node000007" href="$QGCApplication_8cc.html" title=" " alt="" coords="1498,203,1663,229"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="1560,34,1431,43,1291,56,1173,74,1134,84,1113,95,1105,108,1102,121,1105,133,1113,146,1138,165,1176,180,1224,191,1278,200,1394,210,1498,213,1498,218,1393,215,1277,205,1223,197,1175,185,1136,169,1109,150,1100,135,1097,121,1100,106,1110,91,1132,79,1172,68,1291,51,1431,38,1560,29"/>
+<area shape="rect" id="Node000008" href="$QGCCachedTileSet_8cpp.html" title=" " alt="" coords="1124,101,1299,141"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="1560,46,1311,96,1281,103,1280,98,1309,91,1559,41"/>
+<area shape="rect" id="Node000009" href="$QGeoMapReplyQGC_8cpp.html" title=" " alt="" coords="1323,101,1505,141"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="1595,53,1464,103,1462,98,1593,48"/>
+<area shape="rect" id="Node000010" href="$QGeoTiledMappingManagerEngineQGC_8cpp.html" title=" " alt="" coords="1530,93,1781,148"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="1658,59,1658,93,1653,93,1653,59"/>
+<area shape="rect" id="Node000011" href="$TerrainQueryCopernicus_8cc.html" title=" " alt="" coords="1805,101,2004,141"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="1719,48,1855,98,1853,103,1717,53"/>
+<area shape="rect" id="Node000012" href="$TerrainTileCopernicus_8cc.html" title=" " alt="" coords="2029,101,2213,141"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="1751,40,2016,91,2048,98,2047,103,2015,96,1750,45"/>
+<area shape="rect" id="Node000013" href="$TerrainQueryInterface_8cc.html" title=" " alt="" coords="2237,101,2413,141"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="1751,31,1969,53,2097,70,2225,91,2258,98,2257,103,2224,96,2097,75,1968,58,1751,36"/>
+<area shape="rect" id="Node000014" href="$TerrainTileManager_8cc.html" title=" " alt="" coords="2437,108,2671,133"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="1752,29,2053,50,2239,68,2425,91,2504,105,2503,111,2424,96,2238,73,2052,55,1751,34"/>
+<area shape="rect" id="Node000015" href="$QGCFileDownload_8h.html" title="Unified file download utility with decompression, verification, and QML support." alt="" coords="2696,101,2868,141"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="1752,24,1927,27,2159,37,2421,57,2554,72,2684,91,2719,98,2718,103,2683,96,2553,77,2420,63,2159,43,1927,33,1752,29"/>
+<area shape="rect" id="Node000021" href="$JsonHelper_8cc.html" title=" " alt="" coords="2893,108,3079,133"/>
+<area shape="poly" id="edge21_Node000001_Node000021" title=" " alt="" coords="1751,23,1957,25,2238,33,2558,54,2721,70,2881,91,2948,105,2947,111,2880,96,2721,75,2557,59,2237,39,1957,30,1751,28"/>
+<area shape="rect" id="Node000022" href="$QGCNetworkHelper_8cc.html" title=" " alt="" coords="3103,101,3274,141"/>
+<area shape="poly" id="edge22_Node000001_Node000022" title=" " alt="" coords="1751,26,2042,33,2428,45,2812,64,2971,77,3092,91,3127,98,3126,103,3091,96,2970,82,2811,70,2428,51,2042,38,1751,31"/>
+<area shape="rect" id="Node000023" href="$MAVLinkLogManager_8cc.html" title=" " alt="" coords="3299,108,3548,133"/>
+<area shape="poly" id="edge23_Node000001_Node000023" title=" " alt="" coords="1751,23,2016,24,2396,31,2837,52,3064,69,3286,91,3373,105,3372,111,3286,96,3064,74,2837,57,2395,37,2016,29,1751,28"/>
+<area shape="poly" id="edge17_Node000015_Node000007" title=" " alt="" coords="2706,146,2684,151,2593,162,2473,173,2183,191,1664,214,1664,209,2183,186,2472,167,2592,157,2683,145,2705,141"/>
+<area shape="rect" id="Node000016" href="$APMAirframeComponentController_8cc.html" title=" " alt="" coords="2181,196,2482,236"/>
+<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="2701,147,2684,151,2441,199,2440,193,2683,145,2700,141"/>
+<area shape="rect" id="Node000017" href="$FirmwarePlugin_8cc.html" title=" " alt="" coords="2506,196,2653,236"/>
+<area shape="poly" id="edge16_Node000015_Node000017" title=" " alt="" coords="2730,149,2621,198,2619,194,2727,144"/>
+<area shape="rect" id="Node000018" href="$QGCCachedFileDownload_8cc.html" title=" " alt="" coords="2677,196,2887,236"/>
+<area shape="poly" id="edge18_Node000015_Node000018" title=" " alt="" coords="2785,154,2785,196,2779,196,2779,154"/>
+<area shape="rect" id="Node000019" href="$QGCFileDownload_8cc.html" title=" " alt="" coords="2911,196,3083,236"/>
+<area shape="poly" id="edge19_Node000015_Node000019" title=" " alt="" coords="2839,144,2954,193,2952,198,2837,149"/>
+<area shape="rect" id="Node000020" href="$FirmwareUpgradeController_8cc.html" title=" " alt="" coords="3107,196,3329,236"/>
+<area shape="poly" id="edge20_Node000015_Node000020" title=" " alt="" coords="2865,141,2881,145,3115,193,3114,199,2880,151,2863,147"/>
+</map>

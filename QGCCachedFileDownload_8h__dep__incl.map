@@ -1,0 +1,9 @@
+<map id="src/Utilities/FileSystem/QGCCachedFileDownload.h" name="src/Utilities/FileSystem/QGCCachedFileDownload.h">
+<area shape="rect" id="Node000001" title="Cached file download with time&#45;based expiration and fallback support." alt="" coords="263,5,466,45"/>
+<area shape="rect" id="Node000002" href="$QGCCachedFileDownload_8cc.html" title=" " alt="" coords="5,93,215,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="297,52,167,96,165,91,295,47"/>
+<area shape="rect" id="Node000003" href="$ComponentInformationManager_8cc.html" title=" " alt="" coords="239,93,490,133"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="367,59,367,93,362,93,362,59"/>
+<area shape="rect" id="Node000004" href="$ComponentInformationTranslation_8cc.html" title=" " alt="" coords="514,93,781,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="441,47,586,91,585,96,439,52"/>
+</map>

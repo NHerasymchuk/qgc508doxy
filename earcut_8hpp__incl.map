@@ -1,0 +1,21 @@
+<map id="src/Viewer3D/earcut.hpp" name="src/Viewer3D/earcut.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="329,5,511,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,91,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="358,33,105,81,104,76,357,28"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="115,79,184,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="377,33,198,80,197,75,376,28"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="209,79,271,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="392,33,283,76,281,71,390,28"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="295,79,366,104"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="407,33,358,72,354,68,404,29"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="391,79,449,104"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="423,31,423,65,417,65,417,31"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="473,79,551,104"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="436,29,488,68,485,72,433,33"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="575,79,635,104"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="451,28,563,71,562,76,449,33"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="659,79,722,104"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="465,28,647,76,645,81,463,33"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="747,79,803,104"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="491,28,601,48,734,76,732,81,600,53,490,33"/>
+</map>

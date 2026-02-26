@@ -1,0 +1,30 @@
+<map id="src/Utilities/FileSystem/QGCFileDownload.h" name="src/Utilities/FileSystem/QGCFileDownload.h">
+<area shape="rect" id="Node000001" title="Unified file download utility with decompression, verification, and QML support." alt="" coords="1217,5,1389,45"/>
+<area shape="rect" id="Node000002" href="$QGCNetworkHelper_8h.html" title=" " alt="" coords="855,93,1015,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1218,48,1003,93,1002,88,1217,42"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,174,105,199"/>
+<area shape="poly" id="edge13_Node000001_Node000005" title=" " alt="" coords="1217,34,1020,49,746,74,433,114,273,140,117,169,102,173,101,168,116,164,272,134,432,109,745,69,1019,43,1217,29"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="1319,174,1517,199"/>
+<area shape="poly" id="edge14_Node000001_Node000009" title=" " alt="" coords="1303,46,1302,81,1305,100,1312,117,1324,133,1339,146,1372,166,1369,170,1336,150,1320,136,1308,120,1300,101,1296,81,1297,45"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="1541,174,1756,199"/>
+<area shape="poly" id="edge15_Node000001_Node000010" title=" " alt="" coords="1311,45,1328,82,1341,101,1357,116,1386,128,1441,142,1574,169,1573,174,1440,147,1385,133,1354,121,1337,104,1323,85,1306,47"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="1367,93,1557,119"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="1343,43,1428,85,1425,90,1340,48"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="1582,93,1705,119"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="1385,43,1581,88,1580,93,1384,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="763,174,937,199"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="925,121,875,166,871,163,921,117"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="961,174,1080,199"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="950,117,1000,163,996,166,946,121"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="855,110,715,113,531,121,324,139,219,153,117,169,102,173,100,168,116,164,219,147,324,134,531,116,715,107,855,105"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="1104,167,1295,207"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="974,116,1124,160,1122,165,973,121"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="129,167,320,207"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="855,116,625,136,334,169,334,164,624,131,855,111"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="344,174,503,199"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="855,120,697,141,514,169,490,174,489,169,514,164,697,136,855,114"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="1008,116,1308,164,1338,169,1337,174,1307,169,1007,121"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="1016,111,1247,132,1530,164,1567,169,1567,175,1530,169,1247,138,1016,117"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="527,174,739,199"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="892,121,690,173,689,168,891,116"/>
+</map>

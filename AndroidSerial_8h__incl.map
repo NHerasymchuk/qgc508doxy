@@ -1,0 +1,37 @@
+<map id="src/Android/AndroidSerial.h" name="src/Android/AndroidSerial.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="401,5,600,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,124,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="431,33,138,81,137,76,430,28"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="149,79,295,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="457,33,281,78,280,73,455,28"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="320,79,511,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="489,33,441,72,438,68,485,29"/>
+<area shape="rect" id="Node000005" href="$qserialport_8h.html" title=" " alt="" coords="535,79,639,104"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="516,29,564,68,561,72,513,33"/>
+<area shape="rect" id="Node000008" href="$qserialportinfo_8h.html" title=" " alt="" coords="691,79,820,104"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="542,28,702,72,701,78,541,33"/>
+<area shape="rect" id="Node000018" title=" " alt="" coords="845,79,895,104"/>
+<area shape="poly" id="edge17_Node000001_Node000018" title=" " alt="" coords="578,28,698,48,832,76,832,76,831,81,831,81,697,54,577,33"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="278,152,425,177"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="550,107,403,151,402,145,549,101"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="449,152,675,177"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="586,105,573,140,568,138,581,103"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="700,152,811,177"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="758,104,758,138,753,138,753,104"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="835,152,1017,177"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="784,102,887,144,885,149,782,106"/>
+<area shape="rect" id="Node000011" href="$qserialportglobal_8h.html" title=" " alt="" coords="1042,152,1186,177"/>
+<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="813,101,1043,147,1042,152,812,107"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="897,225,1025,251"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="1090,180,999,222,997,217,1088,175"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="1049,225,1179,251"/>
+<area shape="poly" id="edge12_Node000011_Node000013" title=" " alt="" coords="1117,178,1117,212,1111,212,1111,178"/>
+<area shape="rect" id="Node000014" href="$qtserialportexports_8h.html" title=" " alt="" coords="1204,225,1363,251"/>
+<area shape="poly" id="edge13_Node000011_Node000014" title=" " alt="" coords="1142,175,1244,217,1242,222,1140,180"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="959,299,1168,324"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="1249,253,1112,297,1111,292,1247,248"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="1192,299,1375,324"/>
+<area shape="poly" id="edge15_Node000014_Node000016" title=" " alt="" coords="1286,251,1286,285,1281,285,1281,251"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="1399,299,1626,324"/>
+<area shape="poly" id="edge16_Node000014_Node000017" title=" " alt="" coords="1321,248,1463,292,1461,297,1319,253"/>
+</map>

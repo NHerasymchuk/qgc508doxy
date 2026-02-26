@@ -1,0 +1,87 @@
+<map id="src/QtLocationPlugin/QGCTileSet.h" name="src/QtLocationPlugin/QGCTileSet.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="3231,5,3385,45"/>
+<area shape="rect" id="Node000002" href="$MapProvider_8h.html" title=" " alt="" coords="1893,93,2077,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="3217,35,2078,109,2078,103,3216,30"/>
+<area shape="rect" id="Node000027" href="$QGCMapEngine_8cpp.html" title=" " alt="" coords="3371,93,3525,133"/>
+<area shape="poly" id="edge33_Node000001_Node000027" title=" " alt="" coords="3352,50,3419,91,3416,96,3349,55"/>
+<area shape="rect" id="Node000028" href="$QGCMapEngineManager_8h.html" title=" " alt="" coords="3437,181,3632,221"/>
+<area shape="poly" id="edge34_Node000001_Node000028" title=" " alt="" coords="3319,57,3334,96,3346,115,3360,131,3402,160,3448,179,3446,184,3399,164,3357,135,3342,118,3330,98,3314,59"/>
+<area shape="rect" id="Node000030" href="$QGCMapUrlEngine_8h.html" title=" " alt="" coords="3203,181,3362,221"/>
+<area shape="poly" id="edge39_Node000001_Node000030" title=" " alt="" coords="3306,59,3288,182,3283,181,3301,59"/>
+<area shape="rect" id="Node000003" href="$BingMapProvider_8h.html" title=" " alt="" coords="543,181,756,221"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1880,120,1398,137,1085,156,768,184,756,185,756,180,768,179,1085,151,1398,132,1879,114"/>
+<area shape="rect" id="Node000006" href="$ElevationMapProvider_8h.html" title=" " alt="" coords="2235,181,2480,221"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="2081,134,2276,179,2275,184,2079,139"/>
+<area shape="rect" id="Node000010" href="$QGeoMapReplyQGC_8cpp.html" title=" " alt="" coords="2278,277,2461,317"/>
+<area shape="poly" id="edge29_Node000002_Node000010" title=" " alt="" coords="2039,137,2331,274,2328,279,2037,142"/>
+<area shape="rect" id="Node000013" href="$EsriMapProvider_8h.html" title=" " alt="" coords="780,181,988,221"/>
+<area shape="poly" id="edge13_Node000002_Node000013" title=" " alt="" coords="1879,121,1492,142,1247,160,1000,184,989,185,988,180,1000,179,1246,155,1491,136,1879,116"/>
+<area shape="rect" id="Node000015" href="$GenericMapProvider_8h.html" title=" " alt="" coords="1012,181,1247,221"/>
+<area shape="poly" id="edge16_Node000002_Node000015" title=" " alt="" coords="1880,125,1599,149,1259,184,1247,185,1246,180,1258,179,1598,144,1879,120"/>
+<area shape="rect" id="Node000017" href="$GoogleMapProvider_8h.html" title=" " alt="" coords="1271,181,1502,221"/>
+<area shape="poly" id="edge19_Node000002_Node000017" title=" " alt="" coords="1880,132,1515,184,1503,186,1502,180,1514,179,1879,127"/>
+<area shape="rect" id="Node000019" href="$MapProvider_8cpp.html" title=" " alt="" coords="1886,181,2085,221"/>
+<area shape="poly" id="edge22_Node000002_Node000019" title=" " alt="" coords="1988,147,1988,181,1983,181,1983,147"/>
+<area shape="rect" id="Node000020" href="$MapboxMapProvider_8h.html" title=" " alt="" coords="1526,181,1762,221"/>
+<area shape="poly" id="edge23_Node000002_Node000020" title=" " alt="" coords="1898,139,1719,184,1718,179,1897,134"/>
+<area shape="rect" id="Node000022" href="$TianDiTuProvider_8h.html" title=" " alt="" coords="306,181,518,221"/>
+<area shape="poly" id="edge26_Node000002_Node000022" title=" " alt="" coords="1880,118,1638,122,1304,133,920,153,531,184,518,185,518,180,530,179,920,147,1304,128,1638,117,1880,113"/>
+<area shape="rect" id="Node000024" href="$QGeoTileFetcherQGC_8cpp.html" title=" " alt="" coords="2745,277,2935,317"/>
+<area shape="poly" id="edge30_Node000002_Node000024" title=" " alt="" coords="2092,120,2279,141,2387,158,2493,179,2577,201,2659,226,2793,274,2791,279,2658,231,2575,206,2491,184,2386,163,2279,147,2091,125"/>
+<area shape="rect" id="Node000025" href="$QGeoTiledMappingManagerEngineQGC_8cpp.html" title=" " alt="" coords="4525,269,4776,324"/>
+<area shape="poly" id="edge31_Node000002_Node000025" title=" " alt="" coords="2091,113,2403,119,2802,131,3167,150,3298,163,3376,179,3392,188,3402,200,3412,210,3426,219,3473,233,3528,244,3657,258,3806,264,3964,264,4274,259,4407,260,4514,267,4525,268,4525,273,4513,272,4407,265,4274,265,3964,269,3806,269,3657,263,3527,249,3472,238,3424,224,3408,214,3398,203,3388,192,3374,184,3297,169,3166,156,2802,136,2403,125,2091,119"/>
+<area shape="rect" id="Node000026" href="$Viewer3DTileReply_8cc.html" title=" " alt="" coords="2959,277,3158,317"/>
+<area shape="poly" id="edge32_Node000002_Node000026" title=" " alt="" coords="2091,120,2316,142,2447,159,2578,179,2806,227,2992,274,2990,279,2805,232,2577,184,2446,164,2315,147,2091,125"/>
+<area shape="rect" id="Node000004" href="$BingMapProvider_8cpp.html" title=" " alt="" coords="257,277,485,317"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="581,228,428,279,426,274,579,223"/>
+<area shape="rect" id="Node000005" href="$QGCMapUrlEngine_8cpp.html" title=" " alt="" coords="1029,277,1203,317"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="770,220,1017,267,1047,274,1046,279,1015,272,769,225"/>
+<area shape="poly" id="edge9_Node000006_Node000005" title=" " alt="" coords="2221,216,2097,224,1849,233,1655,234,1461,242,1348,253,1215,272,1180,279,1179,274,1214,267,1348,248,1461,237,1654,229,1849,228,2097,219,2221,210"/>
+<area shape="rect" id="Node000007" href="$ElevationMapProvider_8cpp.html" title=" " alt="" coords="1771,277,2031,317"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="2252,227,1994,279,1993,274,2251,222"/>
+<area shape="rect" id="Node000008" href="$QGCCachedTileSet_8cpp.html" title=" " alt="" coords="3407,277,3582,317"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="2494,200,2674,204,2900,215,3148,235,3396,267,3431,274,3430,279,3396,272,3148,240,2899,220,2674,210,2494,206"/>
+<area shape="rect" id="Node000009" href="$QGCMapEngineManager_8cc.html" title=" " alt="" coords="3182,277,3383,317"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="2494,205,2805,225,2988,243,3171,267,3209,274,3208,279,3170,272,2988,248,2804,230,2494,210"/>
+<area shape="poly" id="edge10_Node000006_Node000010" title=" " alt="" coords="2364,235,2370,276,2364,277,2359,235"/>
+<area shape="rect" id="Node000011" href="$TerrainQueryCopernicus_8cc.html" title=" " alt="" coords="2055,277,2254,317"/>
+<area shape="poly" id="edge11_Node000006_Node000011" title=" " alt="" coords="2305,230,2197,279,2195,274,2303,225"/>
+<area shape="rect" id="Node000012" href="$TerrainTileManager_8cc.html" title=" " alt="" coords="2485,284,2720,309"/>
+<area shape="poly" id="edge12_Node000006_Node000012" title=" " alt="" coords="2421,224,2573,281,2571,286,2419,229"/>
+<area shape="poly" id="edge15_Node000013_Node000005" title=" " alt="" coords="945,224,1070,274,1068,279,943,229"/>
+<area shape="rect" id="Node000014" href="$EsriMapProvider_8cpp.html" title=" " alt="" coords="509,277,731,317"/>
+<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="819,228,674,279,672,274,817,223"/>
+<area shape="poly" id="edge18_Node000015_Node000005" title=" " alt="" coords="1127,235,1121,277,1116,276,1122,235"/>
+<area shape="rect" id="Node000016" href="$GenericMapProvider_8cpp.html" title=" " alt="" coords="755,277,1005,317"/>
+<area shape="poly" id="edge17_Node000015_Node000016" title=" " alt="" coords="1067,229,931,279,929,274,1065,224"/>
+<area shape="poly" id="edge21_Node000017_Node000005" title=" " alt="" coords="1320,228,1172,279,1170,274,1318,223"/>
+<area shape="rect" id="Node000018" href="$GoogleMapProvider_8cpp.html" title=" " alt="" coords="1227,277,1472,317"/>
+<area shape="poly" id="edge20_Node000017_Node000018" title=" " alt="" coords="1376,235,1359,278,1354,276,1372,233"/>
+<area shape="poly" id="edge25_Node000020_Node000005" title=" " alt="" coords="1512,225,1215,272,1184,279,1183,274,1214,267,1512,220"/>
+<area shape="rect" id="Node000021" href="$MapboxMapProvider_8cpp.html" title=" " alt="" coords="1496,277,1747,317"/>
+<area shape="poly" id="edge24_Node000020_Node000021" title=" " alt="" coords="1639,235,1629,277,1623,276,1634,234"/>
+<area shape="poly" id="edge28_Node000022_Node000005" title=" " alt="" coords="532,219,670,232,777,239,883,247,1016,267,1051,274,1050,279,1016,272,882,253,776,244,669,238,532,224"/>
+<area shape="rect" id="Node000023" href="$TianDiTuProvider_8cpp.html" title=" " alt="" coords="5,277,232,317"/>
+<area shape="poly" id="edge27_Node000022_Node000023" title=" " alt="" coords="340,228,179,279,177,274,339,223"/>
+<area shape="poly" id="edge36_Node000028_Node000008" title=" " alt="" coords="3524,235,3505,278,3500,276,3519,233"/>
+<area shape="poly" id="edge37_Node000028_Node000009" title=" " alt="" coords="3472,229,3335,279,3333,274,3470,224"/>
+<area shape="poly" id="edge38_Node000028_Node000025" title=" " alt="" coords="3646,203,4031,222,4272,241,4514,267,4525,268,4525,274,4513,272,4271,246,4031,228,3646,209"/>
+<area shape="rect" id="Node000029" href="$QGroundControlQmlGlobal_8cc.html" title=" " alt="" coords="4800,277,5035,317"/>
+<area shape="poly" id="edge35_Node000028_Node000029" title=" " alt="" coords="3646,201,3858,204,4142,215,4464,234,4628,249,4788,267,4834,274,4833,279,4788,272,4627,254,4463,240,4142,220,3857,210,3646,206"/>
+<area shape="poly" id="edge42_Node000030_Node000005" title=" " alt="" coords="3189,208,2093,238,1510,257,1215,272,1179,279,1178,274,1214,267,1510,252,2093,233,3189,202"/>
+<area shape="poly" id="edge40_Node000030_Node000008" title=" " alt="" coords="3339,224,3453,274,3451,279,3337,229"/>
+<area shape="poly" id="edge41_Node000030_Node000009" title=" " alt="" coords="3285,235,3285,277,3280,277,3280,235"/>
+<area shape="poly" id="edge46_Node000030_Node000010" title=" " alt="" coords="3189,208,3050,214,2871,226,2673,245,2474,272,2438,279,2437,274,2473,267,2672,240,2871,221,3049,209,3189,203"/>
+<area shape="poly" id="edge49_Node000030_Node000012" title=" " alt="" coords="3190,214,2981,238,2734,272,2656,287,2655,281,2733,267,2980,233,3190,209"/>
+<area shape="poly" id="edge47_Node000030_Node000024" title=" " alt="" coords="3190,223,2949,272,2917,279,2915,274,2947,267,3189,218"/>
+<area shape="poly" id="edge48_Node000030_Node000025" title=" " alt="" coords="3376,218,3382,219,3553,235,3699,242,3947,243,4196,243,4342,250,4514,267,4525,268,4525,273,4513,272,4341,256,4196,248,3947,248,3699,248,3553,240,3381,224,3375,223"/>
+<area shape="poly" id="edge51_Node000030_Node000026" title=" " alt="" coords="3226,229,3105,279,3103,274,3224,224"/>
+<area shape="rect" id="Node000031" href="$QGCTileCacheDatabase_8cpp.html" title=" " alt="" coords="4293,277,4501,317"/>
+<area shape="poly" id="edge43_Node000030_Node000031" title=" " alt="" coords="3376,218,3382,219,3518,232,3634,239,3832,240,4029,243,4145,251,4282,267,4323,274,4322,279,4281,272,4145,256,4029,248,3832,246,3634,244,3518,238,3381,224,3375,223"/>
+<area shape="rect" id="Node000032" href="$QGCTileCacheWorker_8cpp.html" title=" " alt="" coords="3606,277,3797,317"/>
+<area shape="poly" id="edge44_Node000030_Node000032" title=" " alt="" coords="3376,219,3595,267,3626,274,3625,279,3594,272,3375,224"/>
+<area shape="rect" id="Node000033" href="$QGeoFileTileCacheQGC_8cpp.html" title=" " alt="" coords="3821,277,4027,317"/>
+<area shape="poly" id="edge45_Node000030_Node000033" title=" " alt="" coords="3376,218,3382,219,3502,234,3596,241,3690,250,3810,267,3847,274,3846,279,3809,272,3689,255,3595,247,3501,239,3381,224,3375,223"/>
+<area shape="rect" id="Node000034" href="$Viewer3DTerrainTexture_8cc.html" title=" " alt="" coords="4051,277,4269,317"/>
+<area shape="poly" id="edge50_Node000030_Node000034" title=" " alt="" coords="3376,218,3382,219,3566,236,3710,241,3855,247,4039,267,4080,274,4080,279,4038,272,3854,252,3710,247,3566,242,3381,224,3375,223"/>
+</map>

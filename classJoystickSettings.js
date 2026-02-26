@@ -1,0 +1,26 @@
+var classJoystickSettings =
+[
+    [ "JoystickSettings", "classJoystickSettings.html#a7aee274cb8bb2aef07f5773f5b46792f", null ],
+    [ "axisFrequencyHz", "classJoystickSettings.html#a1ff8cc650be4e4559c0c90cc1e5c881f", null ],
+    [ "buttonFrequencyHz", "classJoystickSettings.html#aa1e4f7dee6611447f0c7869638a9717d", null ],
+    [ "calibrated", "classJoystickSettings.html#a928358daf74687eb63aef06f97848e0e", null ],
+    [ "circleCorrection", "classJoystickSettings.html#a3574f5ce27e8d7541786d5931f9406a5", null ],
+    [ "enableManualControlExtensions", "classJoystickSettings.html#a5d25ed6520812ff4b287f2001a28f2ea", null ],
+    [ "exponentialPct", "classJoystickSettings.html#ad223c4d49289b7df127569cd58bf92d9", null ],
+    [ "negativeThrust", "classJoystickSettings.html#a1fa5345ee51e70603b25cc71d16734da", null ],
+    [ "throttleModeCenterZero", "classJoystickSettings.html#a26e8ae247b266fe7845f589a77883247", null ],
+    [ "throttleSmoothing", "classJoystickSettings.html#a361a6b021eba04f9e20c264ddfe98277", null ],
+    [ "transmitterMode", "classJoystickSettings.html#a58062fc7ca69f1c933c95639b508c67a", null ],
+    [ "useDeadband", "classJoystickSettings.html#aeff63a20c8a3e82e383d3d1a569a3932", null ],
+    [ "axisFrequencyHzName", "classJoystickSettings.html#aef95590a00856cd85fbd5c693adde4f5", null ],
+    [ "buttonFrequencyHzName", "classJoystickSettings.html#a260cca41f69b24216a4ca868d8d9f820", null ],
+    [ "calibratedName", "classJoystickSettings.html#aac4cfa59de40f6df589ff7ec3a303ae3", null ],
+    [ "circleCorrectionName", "classJoystickSettings.html#a3cc3ab83c6979d838a509dc5577c652f", null ],
+    [ "enableManualControlExtensionsName", "classJoystickSettings.html#af53cd820e9e2bec8fc167543b85d2547", null ],
+    [ "exponentialPctName", "classJoystickSettings.html#a08f100d4c0ebff4b96f8d0e185ce0dab", null ],
+    [ "negativeThrustName", "classJoystickSettings.html#ae63531dad35d72e869576c5112b07636", null ],
+    [ "throttleModeCenterZeroName", "classJoystickSettings.html#a2a8b489e00fbb1d407beb59d44bedc12", null ],
+    [ "throttleSmoothingName", "classJoystickSettings.html#aecca92bca3db88b443326c2e6477d8d9", null ],
+    [ "transmitterModeName", "classJoystickSettings.html#a51a03e462cda0a8d2b2e0a44a83d5afb", null ],
+    [ "useDeadbandName", "classJoystickSettings.html#aafbe183a1627a74c1f05082f4ffbb68c", null ]
+];
